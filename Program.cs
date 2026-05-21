@@ -106,9 +106,18 @@ Console.WriteLine();
 
 Guerreiro guerreiro = new Guerreiro();
 Mago mago = new Mago();
-Arqueiro arqueiro = new Arqueiro();
+Arqueiro arqueira = new Arqueiro();
 
+guerreiro.Nome = "Flávio";
+mago.Nome = "Gabriel";
+arqueira.Nome = "Helena";
 
+guerreiro.ReceberDano(20);
+guerreiro.Status();
+guerreiro.RecuperarVida(30);
+guerreiro.Status();
+guerreiro.ReceberDano(100);
+guerreiro.Status();
 
 
 
@@ -120,10 +129,10 @@ PedidoNormal pedidoNormal = new PedidoNormal();
 PedidoExpresso pedidoExpresso = new PedidoExpresso();
 PedidoInternacional pedidoInternacional = new PedidoInternacional();
 
+pedidoNormal.ValorTotal = 100;
+pedidoExpresso.ValorTotal = 200;
+pedidoInternacional.ValorTotal = 300;
 
 
-
-
-
-
+/*============================================================================================================*/
 Console.WriteLine();

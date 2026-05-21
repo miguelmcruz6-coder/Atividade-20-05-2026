@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Aula-POO-20.05.2026")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+8449fac864b3535822b19e487d1265f2481121a2")]
 [assembly: System.Reflection.AssemblyProductAttribute("Aula-POO-20.05.2026")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Aula-POO-20.05.2026")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
